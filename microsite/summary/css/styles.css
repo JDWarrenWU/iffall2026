@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "M PLUS Rounded 1c", sans-serif;
+  background-color: #c6e3f6;
+  color: #1b1b1b;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header,
+main {
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+header {
+  padding-top: 64px;
+  padding-bottom: 24px;
+}
+
+h1 {
+  color: #5a3220;
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+main {
+  flex: 1;
+  padding-top: 8px;
+  padding-bottom: 48px;
+}
+
+p {
+  margin-bottom: 24px;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+.mountain {
+  display: block;
+  width: 100%;
+  height: 280px;
+}
+
+@media (max-width: 700px) {
+  h1 {
+    font-size: 34px;
+  }
+
+  .mountain {
+    height: 150px;
+  }
+}
